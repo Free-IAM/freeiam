@@ -2,6 +2,45 @@
 
 <!-- version list -->
 
+## v0.16.0 (2026-11-22)
+
+### Bug Fixes
+
+- **ldap**: Make automatic DN renaming during modify opt-in
+  ([`a3cf025`](https://github.com/Free-IAM/freeiam/commit/a3cf025512881a08f32916582654fbb549ac5b42))
+
+- **ldap.connection**: Implement centralized asynchronous response dispatcher
+  ([`2fb785c`](https://github.com/Free-IAM/freeiam/commit/2fb785ceb8db33b62a4b8f12e146fba94f52228f))
+
+- **ldap.connection**: Prevent plaintext password exposure in debug logs for password modification
+  operations
+  ([`6c26c39`](https://github.com/Free-IAM/freeiam/commit/6c26c3983e63adc04cb8aac113528a7bba0c0a60))
+
+- **ldap.connection**: Prevent unbounded recursion in subtree deletion
+  ([`7547976`](https://github.com/Free-IAM/freeiam/commit/7547976cdc2b41f010a6e708f060a98f78fae17c))
+
+- **ldap.dn**: Compare normalized RDNs instead of hash values
+  ([`82a70f5`](https://github.com/Free-IAM/freeiam/commit/82a70f548382d2a846b9b6df4dab3b587ee46983))
+
+- **ldap.filter**: Enforce resource limits for LDAP filter parsing
+  ([`b48d2ce`](https://github.com/Free-IAM/freeiam/commit/b48d2ce03c7123e45c727ffb081f5bf521642707))
+
+### Documentation
+
+- **ldap.filter**: Describe filter parsing backends, BER serialization and resource limits
+  ([`f2f3235`](https://github.com/Free-IAM/freeiam/commit/f2f3235ba43217cad56d8443ffbfefb7ec8d7f14))
+
+### Features
+
+- **ldap.dn**: Enforce LDAPv3 DN parsing with configurable pedantic flags
+  ([`41dd72f`](https://github.com/Free-IAM/freeiam/commit/41dd72f4f764ad036c2139a38b9bfdeec851f8c7))
+
+### Performance Improvements
+
+- **benchmarks**: Stabilize LDAP comparison benchmarks
+  ([`cf39343`](https://github.com/Free-IAM/freeiam/commit/cf39343eb62fefb8dfc32d04b55c2fe7f6d7e903))
+
+
 ## v0.15.0 (2026-11-09)
 
 ### Bug Fixes
