@@ -15,7 +15,7 @@ class RefreshRequest(ExtendedRequest):
     def encodedRequestValue(self) -> bytes: ...
 
 class RefreshResponse(ExtendedResponse):
-    responseName: str
+    responseName: str | None
     class RefreshResponseValue(univ.Sequence):
         componentType: Incomplete
 

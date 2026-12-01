@@ -25,7 +25,7 @@ repos:
     - id: rst-directive-colons
     - id: rst-inline-touching-normal
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.6
     hooks:
       - id: ruff-format
         alias: "ruff-format-check"
@@ -80,7 +80,7 @@ repos:
         stages: [ commit-msg ]
         args: ["--strict"]
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: v0.0.86
+    rev: v1.0.0
     hooks:
       - id: ty
   - repo: https://github.com/pre-commit/mirrors-mypy
@@ -89,7 +89,7 @@ repos:
       - id: mypy
         additional_dependencies: ["lark"]
   - repo: https://github.com/pre-commit/mirrors-clang-format
-    rev: v23.1.2
+    rev: v23.1.5
     hooks:
       - id: clang-format
         alias: "clang-format-fix"

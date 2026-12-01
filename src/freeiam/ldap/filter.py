@@ -119,12 +119,12 @@ class Attribute:
     def eq_ext(self, attr: str, value: str) -> 'ExtensibleMatch':
         return Filter.get_extensible(attr, self.matchingrule, value, dn=self.dn)
 
-    def __eq__(self, other: str) -> 'SubstringMatch | EqualityMatch | ExtensibleMatch | ApproximateMatch':  # type: ignore[override]  # ty: ignore[invalid-method-override]
+    def __eq__(self, other: str) -> 'SubstringMatch | EqualityMatch | ExtensibleMatch | ApproximateMatch':  # type: ignore[override]  # ty: ignore[incompatible-method-override]
         if isinstance(other, (list, tuple)):
             return Filter.get_substring(self.attribute, *other)
         return self.eq(self.attribute, other)
 
-    def __ne__(self, other: Sequence[str] | None) -> 'NOT | PresenceMatch':  # type: ignore[override]  # ty: ignore[invalid-method-override]
+    def __ne__(self, other: Sequence[str] | None) -> 'NOT | PresenceMatch':  # type: ignore[override]  # ty: ignore[incompatible-method-override]
         if other is None:
             return Filter.get_pres(self.attribute)
         return Filter.get_not(self == other)  # type: ignore[arg-type]  # ty: ignore[invalid-argument-type]
